@@ -106,7 +106,7 @@ export function AppSidebar() {
         </SidebarGroup>
       </SidebarContent>
 
-      <SidebarFooter className="p-3">
+      <SidebarFooter className="p-3 space-y-2">
         {!collapsed && (
           <div className="rounded-xl border border-primary/30 bg-gradient-card p-3">
             <div className="mb-1 flex items-center gap-1.5">
@@ -118,6 +118,13 @@ export function AppSidebar() {
             </p>
           </div>
         )}
+        <button
+          onClick={handleSignOut}
+          className="flex w-full items-center gap-2 rounded-lg px-2.5 py-2 text-xs text-muted-foreground transition hover:bg-sidebar-accent hover:text-foreground"
+        >
+          <LogOut className="h-3.5 w-3.5" />
+          {!collapsed && <span>Sair</span>}
+        </button>
       </SidebarFooter>
     </Sidebar>
   );

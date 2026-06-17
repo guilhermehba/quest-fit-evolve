@@ -1,12 +1,14 @@
-import { Link, useRouterState } from "@tanstack/react-router";
+import { Link, useRouterState, useNavigate } from "@tanstack/react-router";
 import {
-  LayoutDashboard, Swords, Dumbbell, TrendingUp, Trophy, Crown, Users, Sparkles,
+  LayoutDashboard, Swords, Dumbbell, TrendingUp, Trophy, Crown, Users, Sparkles, LogOut,
 } from "lucide-react";
 import {
   Sidebar, SidebarContent, SidebarGroup, SidebarGroupContent, SidebarGroupLabel,
   SidebarMenu, SidebarMenuButton, SidebarMenuItem, SidebarHeader, SidebarFooter, useSidebar,
 } from "@/components/ui/sidebar";
 import { cn } from "@/lib/utils";
+import { supabase } from "@/integrations/supabase/client";
+import { useQueryClient } from "@tanstack/react-query";
 
 const studentItems = [
   { title: "Dashboard", url: "/app", icon: LayoutDashboard },

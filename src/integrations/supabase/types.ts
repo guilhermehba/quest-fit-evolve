@@ -658,6 +658,10 @@ export type Database = {
         Args: { _student: string; _trainer: string }
         Returns: boolean
       }
+      provision_default_missions: {
+        Args: { _user_id: string }
+        Returns: undefined
+      }
     }
     Enums: {
       achievement_rarity: "common" | "rare" | "epic" | "legendary"
